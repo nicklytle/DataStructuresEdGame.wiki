@@ -57,7 +57,7 @@ TODO
 This folder contains PHP scripts which should be included on the server where you are logging your data. Be sure to also update the URL configuration variables in the LoggingManager object in the Unity Editor so the game knows the server and path to send requests to. These configuration variables should be for the folders which _contains_ these scripts, not the scripts themselves. Do not rename these scripts. 
 
 
-# TiledToJsonEdGame 
+## TiledToJsonEdGame 
 
 This folder contains .tmx [Tiled] level files, generated JSON files, a ruby script which does the conversion, and an executable TiledToJson.exe that was generated with [Ocra](https://github.com/larsch/ocra) from the ruby script. 
 
