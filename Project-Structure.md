@@ -2,7 +2,7 @@ When you first clone the repository, you will see five folders in the directory:
 
 ![entire file structure](todo)
 
-* DataStructureEdGame - The Unity game project
+* DataStructureEdGame - The [Unity](https://docs.unity3d.com/Manual/UnityManual.html) game project
 * Generator - A (currently unfinished) procedural level generation using [ASP](https://en.wikipedia.org/wiki/Answer_set_programming)
 * images - Images for the Wiki and README
 * ServerScripts - PHP scripts which are placed on a server for logging.
