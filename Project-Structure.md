@@ -17,7 +17,7 @@ This folder contains the Unity game project. The game should be opened with Unit
 
 When you open the MainGameScene [scene](https://docs.unity3d.com/Manual/CreatingScenes.html), look in the [Hierarchy](https://docs.unity3d.com/Manual/Hierarchy.html) in the Unity Editor.
 
-![MainGameScene Hierarchy close up](TODO)
+![MainGameScene Hierarchy close up](https://github.com/nicklytle/DataStructuresEdGame/blob/master/images/main_scene_hierarchy.PNG  "MainGameScene Hierarchy close up")
 
 * Main Camera - The scene's camera
 * GameController - Object containing the GameController script
@@ -32,13 +32,12 @@ When you open the MainGameScene [scene](https://docs.unity3d.com/Manual/Creating
 
 The GameController script will set all canvases into their proper active states when the game starts. You may notice that the scene is empty of all game objects. This is because all level objects are instantiated at runtime based on level description files. These level description files are referenced from an array in the WorldGenerator object.
 
-![world generator inspector view](world_generator_inspector0.png)
-
+![world generator inspector view](https://github.com/nicklytle/DataStructuresEdGame/blob/master/images/world_generator_inspector0.PNG  "world generator inspector view")
 ### Assets Structure
 
 Looking at the [Project](https://docs.unity3d.com/Manual/ProjectView.html) window in the Unity Editor:
 
-![Project Assets view](assets_view.png)
+![Project Assets view](https://github.com/nicklytle/DataStructuresEdGame/blob/master/images/assets_view.PNG  "Project Assets view")
 
 * Fonts - Fonts for the game
 * LevelDefs - Level definition JSON files. These are used by the WorldGenerator to create levels
