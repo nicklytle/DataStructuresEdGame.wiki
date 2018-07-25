@@ -35,6 +35,8 @@ This roadmap is meant to help guide contributors with the long term and short te
 
 ### Server side scripts
 * More secure login authentication
+* Improve log data space efficiency
+* Improve format of log data
 
 ### Level editor
 * Have the game load from Tiled .tmx files directly
