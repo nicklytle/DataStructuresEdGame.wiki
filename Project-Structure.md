@@ -1,6 +1,6 @@
 When you first clone the repository, you will see five folders in the directory:
 
-![entire file structure](todo)
+![entire file structure](https://github.com/nicklytle/DataStructuresEdGame/blob/master/images/file_screenshot0.PNG "entire file structure")
 
 * DataStructureEdGame - The [Unity](https://docs.unity3d.com/Manual/UnityManual.html) game project
 * Generator - A (currently unfinished) procedural level generation using [ASP](https://en.wikipedia.org/wiki/Answer_set_programming)
