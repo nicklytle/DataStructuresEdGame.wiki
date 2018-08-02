@@ -60,7 +60,7 @@ This folder contains PHP scripts which should be included on the server where yo
 
 This folder contains .tmx [Tiled] level files, generated JSON files, a ruby script which does the conversion, and an executable TiledToJson.exe that was generated with [Ocra](https://github.com/larsch/ocra) from the ruby script. 
 
-Please view the Level Editor Guide page for more information on making and editing levels.
+Please view the [Level Editor Guide](https://github.com/nicklytle/DataStructuresEdGame/wiki/Level-Editor-Guide) page for more information on making and editing levels.
 
 
 [Tiled]: https://www.mapeditor.org/
