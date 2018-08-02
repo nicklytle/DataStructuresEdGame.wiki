@@ -1,10 +1,12 @@
 Levels in the game are created in [Tiled] and then converted to a JSON level file, which has a format specific to the game. 
 
+**Why have Tiled map files built to JSON? Why not just read Tiled files directly?** We eventually want to create a level generator, and making levels defined in easier to define JSON files make it so any program that can generate a JSON file can also generate level files. 
+
 ## Creating a Level
 
 Levels are made by first creating them in [Tiled] and then converting the map file into a JSON level file using the `TiledToJson.rb` ruby script or `TiledToJson.exe` executable. 
 
-Make sure you have [Tiled] installed. Open it up and click `New Map...`. Make sure Orientation is Orthogonal, the Tiled layer format is CSV, the Tile render order is Left Up, and the Tile size is 64x64px. The map size does not matter, but 20x20 is a fine size. 
+Make sure you have [Tiled] installed. Open it up and click `New Map...`. Make sure Orientation is Orthogonal, the Tiled layer format is CSV, the Tile render order is Left Up, and the Tile size is 64x64px. The map size does not matter, so make it as large or small as you would like. Currently, the script does not support infinite maps. 
 
 ![tiled tutorial image 1](TODO "tiled tutorial image 1")
 
@@ -20,9 +22,15 @@ The `Type` property in Tiled will determine what kind of object it is turned int
 
 This screenshot shows an example of the properties for a single-linked list platform.
 
-![tiled tutorial image 4](TODO "tiled tutorial image 4")
+[!tiled tutorial image 4](TODO "tiled tutorial image 4")
 
-Once you have created the level file, you can build the JSON level file from it.
+Once you have created the level file, you can build the JSON level file from it. Every level MUST have a `Player`, `Goal`, `StartLinkBlock`, and `HelicopterRobot` object. Below is a sample level. 
+
+![tiled tutorial image 5](TODO "tiled tutorial image 5")
+
+### Adding Win Conditions
+
+Levels with Objective Blocks will have the objective blocks fade in or out depending on whether the player has fulfilled the level's win condition or not. By default, levels have no win condition.
 
 ## Building a JSON Level File from a Tiled File
 
@@ -30,11 +38,26 @@ When you have a Tiled level file created, you may then convert/built it into a J
 
 First, place the file into a directory with the TiledToJson.rb script or executable. 
 
-![tiled tutorial building 1]
+![tiled tutorial building 1](TODO)
 
-## Adding Instruction Panels
+Run the following command in the same directory as the level file and the script.
+
+```
+ruby TiledToJson.rb intro_level0.tmx intro_level0.json
+```
+
+If there is an error, make sure that the level has a `Player`, `Goal`, `StartLinkBlock`, and `HelicopterRobot` object, and that any objects which refer other objects don't have names or properties that are misspelled. If it is successful, it will create a new JSON level file.
+
+![tiled tutorial building 2](TODO)
+
+This JSON level file can be given to the WorldGenerator object. If you add it to the list of files then the level will be generated in the game.
+
+![tiled tutorial building 3](TODO)
 
 
+## Creating New Instruction Panels
+
+TODO
 
 ## Level Editor References Guide
 
