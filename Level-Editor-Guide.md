@@ -63,7 +63,11 @@ TODO
 
 This table tells you what the Type filed of an object in Tiled should be for it to be converted to the proper game object for the script.
 
++---+---+---+
+|Object|Type|Other properties|
 
++---+---+---+
+TODO
 
 
 [Tiled]: https://www.mapeditor.org/
