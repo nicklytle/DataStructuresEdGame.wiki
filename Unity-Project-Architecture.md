@@ -19,8 +19,8 @@ TODO
 
 All scripts under GameObject/Components are meant to be reusable scripts for any Virtual Maniupulatives/Game entities which are added into the game. 
 
-* `LinkBehavior` is for object which can connect to ConnectableEntityBehavior objects.
-* `ConnectableEntityBehavior` is for any object which a LinkBehavior object can connect to.
+* `LinkBehavior` is for object which can connect to `ConnectableEntityBehavior` objects.
+* `ConnectableEntityBehavior` is for any object which a `LinkBehavior` object can connect to.
 * `ValueBehavior` is for any object which can have a value attached to it
 * `LoggableBehavior` is for any object that has a LogID to be printed in log messages
 * `ContainerEntityBehavior` is for any object which might contain other components. it can be hidden or revealed.
