@@ -7,7 +7,7 @@ The game is built for Unity 5.6.0 as a 2D project. The code can be broken up int
 
 Below is a diagram with an overview of the game loop. 
 
-![unity game loop diagram](https://github.com/nicklytle/DataStructuresEdGame/blob/master/images/unity_project_architecture_diagram.PNG "unity game loop diagram")
+![unity game loop diagram](https://github.com/nicklytle/DataStructuresEdGame/blob/master/images/unity_project_architecture_diagram.png "unity game loop diagram")
 
 ## Gameplay
 
