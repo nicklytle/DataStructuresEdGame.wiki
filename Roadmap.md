@@ -5,7 +5,7 @@ This roadmap is meant to help guide contributors with the long term and short te
 ## Roadmap
 
 ### Game Features
-* Improve Link block creature animation to make analogy more clear
+* Improve Link block creation animation to make analogy more clear
 * Fix some instruction panels not scaling with the screen resolution properly
 * Change the appearance and of link blocks so it is more obvious player may interact with them
 * Make the game art more unified
