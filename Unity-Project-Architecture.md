@@ -19,17 +19,17 @@ TODO
 
 All scripts under GameObject/Components are meant to be reusable scripts for any Virtual Maniupulatives/Game entities which are added into the game. 
 
-* LinkBehavior is for object which can connect to ConnectableEntityBehavior objects.
-* ConnectableEntityBehavior is for any object which a LinkBehavior object can connect to.
-* ValueBehavior is for any object which can have a value attached to it
-* LoggableBehavior is for any object that has a LogID to be printed in log messages
-* ContainerEntityBehavior is for any object which might contain other components. it can be hidden or revealed.
+* `LinkBehavior` is for object which can connect to ConnectableEntityBehavior objects.
+* `ConnectableEntityBehavior` is for any object which a LinkBehavior object can connect to.
+* `ValueBehavior` is for any object which can have a value attached to it
+* `LoggableBehavior` is for any object that has a LogID to be printed in log messages
+* `ContainerEntityBehavior` is for any object which might contain other components. it can be hidden or revealed.
 
 Note that adding these components to new game objects may not make it behave exactly as you want it to. You might still need to create a new behavior script for any new element that you add in to facilitate the behavior of these different components. For an example of this, see the `PlatformBehavior` script, which is has a `ConnectableEntityBehavior`, `ContainerEntityBehavior`, `LoggableBehavior`, and contains a `LinkBehavior` object and a `ValueBehavior` object.  
 
 New pull requests can also add any components which may give reusable behavior for any Virtual Manipulatives for data structures. 
 
-# User Interface
+## User Interface
 
 All of the scripts used by the UI/HUD is found under the Scripts/UI folder. `HUDBehavior` is the main class for all game-related UI elements. The `LoginPanelBehavior` is used for the HUD which players first see for logging in. 
 
