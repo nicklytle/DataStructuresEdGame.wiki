@@ -65,6 +65,7 @@ This table tells you what the Type filed of an object in Tiled should be for it 
 
 
 |Object|Type|Other properties|
+| --- | --- | --- |
 | TODO | TODO| TODO|
 
 TODO
